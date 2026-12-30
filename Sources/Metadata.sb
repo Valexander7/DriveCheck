@@ -1,0 +1,11 @@
+(version 1)
+; Only the worker enters this profile. It has no UI, network, or output files.
+; In particular, allow stat and directory enumeration, never reading regular files.
+(allow default)
+(deny network*)
+(deny file-write*)
+(deny process-fork)
+(deny file-read-data
+  (require-all
+    (vnode-type REGULAR-FILE)
+    (require-any (subpath (param "CLOUD")) (subpath (param "ROOT")))))
