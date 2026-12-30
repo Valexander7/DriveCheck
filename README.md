@@ -61,7 +61,7 @@ The [Google Drive files resource](https://developers.google.com/workspace/drive/
 
 Our first goal is **US$99** for one year of the [Apple Developer Program](https://developer.apple.com/programs/enroll/). Membership would let us sign DriveCheck and submit it to Apple for notarization. On Macs with default settings, an approved build would show the standard first-open confirmation instead of blocking the app.
 
-DriveCheck is free and open source. GitHub Sponsors is not active yet.
+[Sponsor DriveCheck on GitHub](https://github.com/sponsors/Valexander7) · DriveCheck is free and open source.
 
 ## Build and test
 
