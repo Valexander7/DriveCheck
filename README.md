@@ -57,6 +57,12 @@ Open the file's details, select **Compare fingerprints**, then paste both values
 
 The [Google Drive files resource](https://developers.google.com/workspace/drive/api/reference/rest/v3/files) provides the file ID, size as a byte string, and SHA-256 where available. DriveCheck also understands the connector field `sha256_checksum`. The selected ID and size must agree, and records explicitly marked as trashed are rejected. A positive result covers the supplied fingerprint and that reported version only. This offline check relies on the metadata you supply. It cannot authenticate the response or guarantee a backup. Missing IDs, Google Docs, shortcuts, stale records and missing hashes may prevent verification. Comparison results are cleared when the report closes or refreshes.
 
+## Help fund Apple notarization
+
+Our first goal is **US$99** for one year of the [Apple Developer Program](https://developer.apple.com/programs/enroll/). Membership would let us sign DriveCheck and submit it to Apple for notarization. On Macs with default settings, an approved build would show the standard first-open confirmation instead of blocking the app.
+
+DriveCheck is free and open source. GitHub Sponsors is not active yet.
+
 ## Build and test
 
 macOS 14 or later, Apple Command Line Tools with a modern Swift compiler, and the built-in `sandbox-exec` utility. Python 3 is used for development tests only. No package downloads. Build from a local checkout outside the Drive folder.
